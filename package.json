@@ -1,0 +1,19 @@
+{
+  "name": "knxproj-stats",
+  "version": "1.2.0",
+  "description": "Zero-dependency local ETS4/ETS5/ETS6 .knxproj XML topology counter and TP1 physics notes.",
+  "type": "module",
+  "bin": {
+    "knxproj-stats": "./knxproj-stats.mjs"
+  },
+  "license": "MIT",
+  "keywords": [
+    "knx",
+    "ets6",
+    "ets5",
+    "knxproj",
+    "home-automation",
+    "building-automation",
+    "tp1"
+  ]
+}
